@@ -6,7 +6,6 @@
     <title>Luis Guilherme Pelucio - Resume</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        /* Estilos Globais */
         body {
             font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
             margin: 0;
@@ -17,29 +16,25 @@
             display: flex;
             justify-content: center;
         }
-
-        /* Container Principal do Currículo */
         .resume-container {
             width: 100%;
-            max-width: 800px; /* Largura máxima, como na imagem */
+            max-width: 800px; 
             padding: 20px;
             margin: 0 auto;
-            border-left: 1px solid #f0f0f0; /* Uma linha bem suave nas laterais, como na UI do Framer */
+            border-left: 1px solid #f0f0f0; 
             border-right: 1px solid #f0f0f0;
         }
 
-        /* Linha tracejada do topo */
         .dashed-line {
             width: 100%;
             border-top: 1px dashed #d0d0d0;
             margin-bottom: 20px;
-            position: absolute; /* Para ficar no topo */
-            top: 60px; /* Ajuste para a UI do Framer */
+            position: absolute; 
+            top: 60px; 
             left: 0;
             right: 0;
         }
 
-        /* Cabeçalho do Topo (Localização e Relógio) */
         .header-top {
             display: flex;
             justify-content: space-between;
@@ -47,7 +42,7 @@
             color: #888;
             letter-spacing: 0.1em;
             text-transform: uppercase;
-            margin-bottom: 80px; /* Espaço para o tracejado e para o nome */
+            margin-bottom: 80px; 
             padding-top: 20px;
         }
 
@@ -58,11 +53,10 @@
         }
 
         .header-top i {
-            color: #4e59ff; /* Cor azul dos ícones */
+            color: #4e59ff;
             font-size: 1rem;
         }
 
-        /* Nome e Título */
         .main-info {
             text-align: center;
             margin-bottom: 60px;
@@ -81,7 +75,6 @@
             margin: 0;
         }
 
-        /* Seções Gerais */
         main {
             padding: 0 20px;
         }
@@ -98,7 +91,7 @@
             letter-spacing: 0.2em;
             margin: 0 0 20px 0;
             padding-bottom: 10px;
-            border-bottom: 1px solid #eaeaea; /* Linha de seção suave */
+            border-bottom: 1px solid #eaeaea; 
         }
 
         p {
@@ -107,7 +100,7 @@
             font-size: 0.9rem;
         }
 
-        /* Estilo para itens de Experiência e Educação */
+      
         .item {
             display: flex;
             align-items: flex-start;
@@ -127,33 +120,33 @@
             position: relative;
         }
 
-        /* Círculo verde para o Spotify */
+    
         .icon.spotify {
             background-color: #1ed760;
-            border-radius: 50%; /* Círculo */
+            border-radius: 50%; 
         }
 
         .icon.spotify::after {
-            content: ''; /* Código FontAwesome para Spotify */
+            content: ''; 
             font-family: 'Font Awesome 6 Brands';
             color: white;
             font-size: 1.3rem;
         }
 
-        /* Ícone ID genérico para Typeform */
+  
         .icon.id {
-            background-color: #e0e0e0; /* Um cinza claro */
+            background-color: #e0e0e0; 
             border-radius: 5px;
         }
 
         .icon.id::after {
-            content: ''; /* Código FontAwesome para cartão de ID */
+            content: ''; 
             font-family: 'Font Awesome 6 Free';
             color: #555;
             font-size: 1.3rem;
         }
 
-        /* Estilo dos pontos de bala na Experiência */
+    
         .experience ul {
             list-style: none;
             padding: 0;
@@ -169,14 +162,13 @@
         }
 
         .experience li::before {
-            content: '•'; /* Ponto de bala */
+            content: '•'; 
             position: absolute;
             left: 0;
-            color: #4e59ff; /* Cor azul dos pontos */
+            color: #4e59ff; 
             font-weight: bold;
         }
 
-        /* Subtítulos dos itens (Cargo/Data) */
         .job-title, .edu-title {
             font-size: 1rem;
             font-weight: 600;
@@ -192,7 +184,6 @@
             margin: 0 0 10px 0;
         }
 
-        /* Estilo para Certificações */
         .certification-item {
             display: flex;
             align-items: center;
@@ -217,7 +208,7 @@
 
         .certification-name {
             font-size: 0.9rem;
-            color: #4e59ff; /* Cor azul link */
+            color: #4e59ff; 
             font-weight: 500;
         }
     </style>
@@ -291,18 +282,15 @@
             const clockDisplay = document.getElementById('clock-display');
             const now = new Date();
             
-            // Formatar a hora para ter sempre dois dígitos (ex: 09:05)
+           
             const hours = now.getHours().toString().padStart(2, '0');
             const minutes = now.getMinutes().toString().padStart(2, '0');
             
-            // Atualizar o texto do relógio
             clockDisplay.innerText = `${hours}:${minutes}`;
         }
 
-        // Chamar a função imediatamente para mostrar a hora assim que a página carrega
         updateClock();
 
-        // Configurar o relógio para atualizar a cada segundo (1000 milissegundos)
         setInterval(updateClock, 1000);
     </script>
 </body>
